@@ -16,6 +16,5 @@
 <br>
   
 <p/>
-<delet>
-<go>
+<del>go</del>
 
