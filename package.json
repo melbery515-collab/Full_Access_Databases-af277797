@@ -1,0 +1,21 @@
+{
+  "name": "full-access-databases",
+  "version": "1.0.0",
+  "description": "Previewing all databases created on Access Database",
+  "scripts": {
+    "dev": "python -m http.server 8000 || python3 -m http.server 8000",
+    "build": "echo 'Static HTML - no build required'",
+    "deploy": "vercel deploy"
+  },
+  "keywords": [
+    "access",
+    "database",
+    "documentation"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@vercel/speed-insights": "^1.0.12"
+  },
+  "devDependencies": {}
+}
